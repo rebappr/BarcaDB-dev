@@ -19743,12 +19743,12 @@
     "season": "2026/27",
     "position": "4",
     "club": "Real Betis",
-    "matches": "13",
+    "matches": "14",
     "wins": "8",
     "draws": "3",
-    "losses": "2",
-    "goals": "21:16",
-    "difference": "5",
+    "losses": "3",
+    "goals": "21:17",
+    "difference": "4",
     "points": "27"
   },
   {
@@ -19850,6 +19850,18 @@
   {
     "season": "2026/27",
     "position": "13",
+    "club": "Rayo Vallecano",
+    "matches": "13",
+    "wins": "4",
+    "draws": "3",
+    "losses": "6",
+    "goals": "16:22",
+    "difference": "-6",
+    "points": "15"
+  },
+  {
+    "season": "2026/27",
+    "position": "14",
     "club": "Osasuna",
     "matches": "13",
     "wins": "4",
@@ -19861,7 +19873,7 @@
   },
   {
     "season": "2026/27",
-    "position": "14",
+    "position": "15",
     "club": "Celta Vigo",
     "matches": "13",
     "wins": "2",
@@ -19873,25 +19885,13 @@
   },
   {
     "season": "2026/27",
-    "position": "15",
+    "position": "16",
     "club": "Levante",
     "matches": "14",
     "wins": "2",
     "draws": "6",
     "losses": "6",
     "goals": "18:25",
-    "difference": "-7",
-    "points": "12"
-  },
-  {
-    "season": "2026/27",
-    "position": "16",
-    "club": "Rayo Vallecano",
-    "matches": "12",
-    "wins": "3",
-    "draws": "3",
-    "losses": "6",
-    "goals": "15:22",
     "difference": "-7",
     "points": "12"
   },
