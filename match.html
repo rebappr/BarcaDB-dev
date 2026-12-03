@@ -1916,6 +1916,10 @@ let timelineHtml = `
 
 events.forEach(event => {
 
+const penaltyBadge = event.penalty
+ ? ' <span class="event-icon" title="Penalty">🥅</span>'
+ : '';
+
 if(event.halftime){
 
     timelineHtml += `
@@ -1942,7 +1946,10 @@ if(event.side === "right"){
 content = `
            <span class="event-icon">⚽</span>
 
-           <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+           	<strong>
+			 ${playerLink(event.player, event.isBarcaPlayer)}
+			 ${penaltyBadge}
+			</strong>
 
            <span class="timeline-score">
                ${event.score}
@@ -1959,7 +1966,10 @@ content = `
 }else{
 
 content = `
-	   <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+	   	<strong>
+		 ${playerLink(event.player, event.isBarcaPlayer)}
+		 ${penaltyBadge}
+		</strong>
 	
 	   <span class="timeline-score">
 	       ${event.score}
