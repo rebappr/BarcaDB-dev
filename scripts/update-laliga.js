@@ -218,8 +218,8 @@ finishedData.matches
    points:
     String(team.points),
 
-   form:
-    (formMap[club] || []).join(","),
+  form:
+   formMap[club] || [],
 
    nextOpponent:
     nextOpponentMap[club] || ""
