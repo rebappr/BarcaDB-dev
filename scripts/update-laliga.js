@@ -15,51 +15,54 @@ async function run() {
   { headers }
  );
 
- console.log(
-  "Standings API status: " +
-  standingsResponse.status
- );
-
  if (!standingsResponse.ok) {
   throw new Error(
-   "Standings API returned " +
-   standingsResponse.status
+   `Standings API returned ${standingsResponse.status}`
   );
  }
 
- const apiData =
- await standingsResponse.json();
+ const standingsData =
+  await standingsResponse.json();
 
- // Upcoming matches
- const matchesResponse = await fetch(
+ // Scheduled matches
+ const upcomingResponse = await fetch(
   "https://api.football-data.org/v4/competitions/PD/matches?status=SCHEDULED",
   { headers }
  );
 
- console.log(
-  "Matches API status: " +
-  matchesResponse.status
- );
-
- if (!matchesResponse.ok) {
+ if (!upcomingResponse.ok) {
   throw new Error(
-   "Matches API returned " +
-   matchesResponse.status
+   `Upcoming API returned ${upcomingResponse.status}`
   );
  }
 
- const matchesData =
- await matchesResponse.json();
+ const upcomingData =
+  await upcomingResponse.json();
+
+ // Finished matches
+ const finishedResponse = await fetch(
+  "https://api.football-data.org/v4/competitions/PD/matches?status=FINISHED",
+  { headers }
+ );
+
+ if (!finishedResponse.ok) {
+  throw new Error(
+   `Finished API returned ${finishedResponse.status}`
+  );
+ }
+
+ const finishedData =
+  await finishedResponse.json();
 
  const season =
-  apiData.season.startDate.slice(0, 4) +
+  standingsData.season.startDate.slice(0, 4) +
   "/" +
-  apiData.season.endDate.slice(2, 4);
+  standingsData.season.endDate.slice(2, 4);
 
  const standings =
- apiData.standings.find(
-  x => x.type === "TOTAL"
- );
+  standingsData.standings.find(
+   x => x.type === "TOTAL"
+  );
 
  if (!standings) {
   throw new Error(
@@ -67,11 +70,12 @@ async function run() {
   );
  }
 
- // Next opponent lookup
+ // NEXT OPPONENT
+
  const nextOpponentMap = {};
 
- matchesData.matches
- .sort((a, b) =>
+ upcomingData.matches
+ .sort((a,b) =>
   new Date(a.utcDate) -
   new Date(b.utcDate)
  )
@@ -85,12 +89,70 @@ async function run() {
    CLUB_MAP[match.awayTeam.name] ||
    match.awayTeam.name;
 
-  if (!nextOpponentMap[home]) {
+  if(!nextOpponentMap[home]){
    nextOpponentMap[home] = away;
   }
 
-  if (!nextOpponentMap[away]) {
+  if(!nextOpponentMap[away]){
    nextOpponentMap[away] = home;
+  }
+
+ });
+
+ // LAST 5 FORM
+
+ const formMap = {};
+
+ finishedData.matches
+ .sort((a,b) =>
+  new Date(b.utcDate) -
+  new Date(a.utcDate)
+ )
+ .forEach(match => {
+
+  const home =
+   CLUB_MAP[match.homeTeam.name] ||
+   match.homeTeam.name;
+
+  const away =
+   CLUB_MAP[match.awayTeam.name] ||
+   match.awayTeam.name;
+
+  const homeGoals =
+   match.score.fullTime.home;
+
+  const awayGoals =
+   match.score.fullTime.away;
+
+  let homeResult = "D";
+  let awayResult = "D";
+
+  if(homeGoals > awayGoals){
+
+   homeResult = "W";
+   awayResult = "L";
+
+  }else if(homeGoals < awayGoals){
+
+   homeResult = "L";
+   awayResult = "W";
+
+  }
+
+  if(!formMap[home]){
+   formMap[home] = [];
+  }
+
+  if(!formMap[away]){
+   formMap[away] = [];
+  }
+
+  if(formMap[home].length < 5){
+   formMap[home].push(homeResult);
+  }
+
+  if(formMap[away].length < 5){
+   formMap[away].push(awayResult);
   }
 
  });
@@ -102,10 +164,12 @@ async function run() {
    team.team.name;
 
   if (!CLUB_MAP[apiName]) {
+
    console.log(
     "UNKNOWN CLUB: " +
     apiName
    );
+
   }
 
   const club =
@@ -143,7 +207,7 @@ async function run() {
     String(team.points),
 
    form:
-    team.form || "",
+    (formMap[club] || []).join(","),
 
    nextOpponent:
     nextOpponentMap[club] || ""
@@ -152,20 +216,30 @@ async function run() {
 
  });
 
- const existing = JSON.parse(
-  fs.readFileSync(
-   "data/tablelaliga.json",
-   "utf8"
-  )
- );
+ let existing = [];
+
+ try {
+
+  existing = JSON.parse(
+   fs.readFileSync(
+    "data/tablelaliga.json",
+    "utf8"
+   )
+  );
+
+ } catch {
+
+  existing = [];
+
+ }
 
  const historical =
- existing.filter(
-  row => row.season !== season
- );
+  existing.filter(
+   row => row.season !== season
+  );
 
  const finalData =
- historical.concat(currentRows);
+  historical.concat(currentRows);
 
  fs.writeFileSync(
   "data/tablelaliga.json",
@@ -177,7 +251,7 @@ async function run() {
  );
 
  console.log(
-  "Updated " + season
+  `Updated ${season}`
  );
 
 }
