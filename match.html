@@ -1986,7 +1986,35 @@ content = `
 
 }
 
-}else if(event.on){
+}
+
+if(event.assist !== undefined){
+
+   // góly
+
+}else if(event.missedPenalty){
+
+   if(event.side === "right"){
+
+      content = `
+      <span class="event-icon">❌</span>
+      <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+      <span class="assist-text">Missed penalty</span>
+      `;
+
+   }else{
+
+      content = `
+      <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+      <span class="assist-text">Missed penalty</span>
+      <span class="event-icon">❌</span>
+      `;
+
+   }
+
+}
+
+else if(event.on){
 
 if(event.side === "right"){
 
