@@ -1670,8 +1670,8 @@
     ]
   },
   "Joan Garcia": {
-    "overall": 6.56,
-    "form": 6.11,
+    "overall": 6.61,
+    "form": 6.32,
     "matches": 19,
     "minutes": 1665,
     "goals": 0,
@@ -1679,10 +1679,10 @@
     "yellowCards": 0,
     "redCards": 0,
     "cleanSheets": 5,
-    "savePct": 66.1,
+    "savePct": 66.8,
     "seasons": {
       "2026/27": {
-        "rating": 6.56,
+        "rating": 6.61,
         "matches": 19,
         "minutes": 1665,
         "goals": 0,
@@ -1793,7 +1793,7 @@
       {
         "matchId": 4476,
         "season": "2026/27",
-        "rating": 6.05
+        "rating": 7.12
       }
     ]
   },
