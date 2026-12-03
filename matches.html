@@ -245,7 +245,8 @@ linear-gradient(
 display:grid;
 grid-template-columns:
 80px
-1.3fr
+1.2fr
+90px
 1fr
 70px
 90px;
@@ -267,7 +268,8 @@ opacity:.7;
 display:grid;
 grid-template-columns:
 80px
-1.3fr
+1.2fr
+90px
 1fr
 70px
 90px;
@@ -560,8 +562,13 @@ padding:3px 8px;
 color:transparent;
 }
 
-.matches-header div:nth-child(4),
-.matches-line div:nth-child(4){
+.matches-header div:nth-child(3),
+.matches-line div:nth-child(3){
+display:none;
+}
+
+.matches-header div:nth-child(5),
+.matches-line div:nth-child(5){
 display:none;
 }
 
@@ -855,6 +862,7 @@ display:none;
 
                 <div>Date</div>
                 <div>Competition</div>
+				<div>Matchday</div>
                 <div>Opponent</div>
                 <div>Venue</div>
                 <div>Result</div>
@@ -1119,6 +1127,10 @@ return `
 			        : ""
 			    }
 			    <span>${match.Competition}</span>
+			</div>
+
+			<div>
+			 	${match.Matchday || "-"}
 			</div>
 
 			<div class="opponent-cell">
