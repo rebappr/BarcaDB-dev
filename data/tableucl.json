@@ -10,7 +10,7 @@
     "goals": "18:8",
     "difference": "10",
     "points": "15",
-    "form": "",
+    "form": "W,W,W,W,W",
     "nextOpponent": "Arsenal"
   },
   {
@@ -24,7 +24,7 @@
     "goals": "22:7",
     "difference": "15",
     "points": "13",
-    "form": "",
+    "form": "D,W,W,W,W",
     "nextOpponent": "Aston Villa"
   },
   {
@@ -38,7 +38,7 @@
     "goals": "20:6",
     "difference": "14",
     "points": "12",
-    "form": "",
+    "form": "W,W,W,L,W",
     "nextOpponent": "Real Betis"
   },
   {
@@ -52,7 +52,7 @@
     "goals": "18:7",
     "difference": "11",
     "points": "12",
-    "form": "",
+    "form": "W,W,L,W,W",
     "nextOpponent": "Manchester City"
   },
   {
@@ -66,7 +66,7 @@
     "goals": "17:10",
     "difference": "7",
     "points": "12",
-    "form": "",
+    "form": "W,L,W,W,W",
     "nextOpponent": "Porto"
   },
   {
@@ -80,7 +80,7 @@
     "goals": "10:6",
     "difference": "4",
     "points": "12",
-    "form": "",
+    "form": "W,L,W,W,W",
     "nextOpponent": "Como"
   },
   {
@@ -94,7 +94,7 @@
     "goals": "9:4",
     "difference": "5",
     "points": "11",
-    "form": "",
+    "form": "D,W,D,W,W",
     "nextOpponent": "Real Madrid"
   },
   {
@@ -108,7 +108,7 @@
     "goals": "14:9",
     "difference": "5",
     "points": "10",
-    "form": "",
+    "form": "D,W,W,L,W",
     "nextOpponent": "FC Barcelona"
   },
   {
@@ -122,7 +122,7 @@
     "goals": "10:6",
     "difference": "4",
     "points": "10",
-    "form": "",
+    "form": "D,W,L,W,W",
     "nextOpponent": "Roma"
   },
   {
@@ -136,7 +136,7 @@
     "goals": "8:6",
     "difference": "2",
     "points": "10",
-    "form": "",
+    "form": "D,W,W,L,W",
     "nextOpponent": "Inter Milan"
   },
   {
@@ -150,7 +150,7 @@
     "goals": "12:7",
     "difference": "5",
     "points": "9",
-    "form": "",
+    "form": "L,L,W,W,W",
     "nextOpponent": "PSG"
   },
   {
@@ -164,7 +164,7 @@
     "goals": "10:6",
     "difference": "4",
     "points": "9",
-    "form": "",
+    "form": "W,W,W,L,L",
     "nextOpponent": "Borussia Dortmund"
   },
   {
@@ -178,7 +178,7 @@
     "goals": "11:10",
     "difference": "1",
     "points": "9",
-    "form": "",
+    "form": "L,W,W,W,L",
     "nextOpponent": "Napoli"
   },
   {
@@ -192,7 +192,7 @@
     "goals": "9:9",
     "difference": "0",
     "points": "9",
-    "form": "",
+    "form": "W,W,W,L,L",
     "nextOpponent": "AEK Athens"
   },
   {
@@ -206,7 +206,7 @@
     "goals": "13:7",
     "difference": "6",
     "points": "8",
-    "form": "",
+    "form": "L,W,D,D,W",
     "nextOpponent": "Slávia Praha"
   },
   {
@@ -220,7 +220,7 @@
     "goals": "7:11",
     "difference": "-4",
     "points": "8",
-    "form": "",
+    "form": "W,W,D,L,D",
     "nextOpponent": "Linz"
   },
   {
@@ -234,7 +234,7 @@
     "goals": "7:6",
     "difference": "1",
     "points": "7",
-    "form": "",
+    "form": "L,L,D,W,W",
     "nextOpponent": "Lille"
   },
   {
@@ -248,7 +248,7 @@
     "goals": "6:5",
     "difference": "1",
     "points": "7",
-    "form": "",
+    "form": "W,L,D,W,L",
     "nextOpponent": "PSV Eindhoven"
   },
   {
@@ -262,7 +262,7 @@
     "goals": "10:10",
     "difference": "0",
     "points": "7",
-    "form": "",
+    "form": "D,W,L,L,W",
     "nextOpponent": "Leipzig"
   },
   {
@@ -276,7 +276,7 @@
     "goals": "5:9",
     "difference": "-4",
     "points": "7",
-    "form": "",
+    "form": "W,D,L,W,L",
     "nextOpponent": "Lens"
   },
   {
@@ -290,7 +290,7 @@
     "goals": "10:10",
     "difference": "0",
     "points": "6",
-    "form": "",
+    "form": "L,W,W,L,L",
     "nextOpponent": "Fenerbahce"
   },
   {
@@ -304,7 +304,7 @@
     "goals": "7:7",
     "difference": "0",
     "points": "6",
-    "form": "",
+    "form": "W,W,L,L,L",
     "nextOpponent": "Liverpool"
   },
   {
@@ -318,7 +318,7 @@
     "goals": "8:12",
     "difference": "-4",
     "points": "6",
-    "form": "",
+    "form": "W,L,L,W,L",
     "nextOpponent": "Manchester United"
   },
   {
@@ -332,7 +332,7 @@
     "goals": "9:14",
     "difference": "-5",
     "points": "6",
-    "form": "",
+    "form": "W,L,L,W,L",
     "nextOpponent": "Sabah"
   },
   {
@@ -346,7 +346,7 @@
     "goals": "12:10",
     "difference": "2",
     "points": "5",
-    "form": "",
+    "form": "D,L,W,L,D",
     "nextOpponent": "Sporting CP"
   },
   {
@@ -360,7 +360,7 @@
     "goals": "4:5",
     "difference": "-1",
     "points": "4",
-    "form": "",
+    "form": "L,L,L,W,D",
     "nextOpponent": "Slovan Bratislava"
   },
   {
@@ -374,7 +374,7 @@
     "goals": "9:12",
     "difference": "-3",
     "points": "4",
-    "form": "",
+    "form": "L,W,L,D,L",
     "nextOpponent": "Feyenoord"
   },
   {
@@ -388,7 +388,7 @@
     "goals": "8:13",
     "difference": "-5",
     "points": "4",
-    "form": "",
+    "form": "D,L,W,L,L",
     "nextOpponent": "Club Brugge"
   },
   {
@@ -402,7 +402,7 @@
     "goals": "6:11",
     "difference": "-5",
     "points": "4",
-    "form": "",
+    "form": "W,D,L,L,L",
     "nextOpponent": "Stuttgart"
   },
   {
@@ -416,7 +416,7 @@
     "goals": "4:9",
     "difference": "-5",
     "points": "4",
-    "form": "",
+    "form": "L,L,W,L,D",
     "nextOpponent": "Atlético Madrid"
   },
   {
@@ -430,7 +430,7 @@
     "goals": "5:12",
     "difference": "-7",
     "points": "3",
-    "form": "",
+    "form": "L,L,L,L,W",
     "nextOpponent": "Galatasaray"
   },
   {
@@ -444,7 +444,7 @@
     "goals": "4:12",
     "difference": "-8",
     "points": "3",
-    "form": "",
+    "form": "L,L,L,W,L",
     "nextOpponent": "Viking"
   },
   {
@@ -458,7 +458,7 @@
     "goals": "5:14",
     "difference": "-9",
     "points": "3",
-    "form": "",
+    "form": "L,L,L,W,L",
     "nextOpponent": "Villarreal"
   },
   {
@@ -472,7 +472,7 @@
     "goals": "5:19",
     "difference": "-14",
     "points": "3",
-    "form": "",
+    "form": "L,L,L,L,W",
     "nextOpponent": "Bodø/Glimt"
   },
   {
@@ -486,7 +486,7 @@
     "goals": "5:10",
     "difference": "-5",
     "points": "1",
-    "form": "",
+    "form": "L,L,D,L,L",
     "nextOpponent": "Bayern München"
   },
   {
@@ -500,7 +500,7 @@
     "goals": "1:19",
     "difference": "-18",
     "points": "0",
-    "form": "",
+    "form": "L,L,L,L,L",
     "nextOpponent": "Shakhtar"
   }
 ]
