@@ -1384,13 +1384,7 @@ function renderPlayerName(name, isBarcaPlayer = true){
 }
 
     return `
-        <a
-            class="player-link"
-            href="player.html?name=${encodeURIComponent(name)}">
-
-            ${escapeHtml(name)}
-
-        </a>
+        <a class="player-link" href="player.html?name=${encodeURIComponent(name)}">${escapeHtml(name)}</a>
     `;
 }
 
@@ -1628,13 +1622,7 @@ function playerLink(name, isBarcaPlayer = true){
 	}
 
 	return `
-	<a
-	class="player-link"
-	href="player.html?name=${encodeURIComponent(name)}">
-
-	${escapeHtml(name)}
-
-	</a>
+	<a class="player-link" href="player.html?name=${encodeURIComponent(name)}">${escapeHtml(name)}</a>
 	`;
 }
 
