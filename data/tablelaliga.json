@@ -19714,7 +19714,7 @@
     "goals": "58:17",
     "difference": "41",
     "points": "42",
-    "form": "",
+    "form": "W,W,W,W,W",
     "nextOpponent": "Celta Vigo"
   },
   {
@@ -19728,7 +19728,7 @@
     "goals": "38:13",
     "difference": "25",
     "points": "36",
-    "form": "",
+    "form": "W,L,W,W,W",
     "nextOpponent": "Athletic Club"
   },
   {
@@ -19742,7 +19742,7 @@
     "goals": "30:14",
     "difference": "16",
     "points": "34",
-    "form": "",
+    "form": "L,W,W,L,W",
     "nextOpponent": "Real Betis"
   },
   {
@@ -19756,7 +19756,7 @@
     "goals": "21:17",
     "difference": "4",
     "points": "27",
-    "form": "",
+    "form": "L,D,W,W,D",
     "nextOpponent": "Atlético Madrid"
   },
   {
@@ -19770,7 +19770,7 @@
     "goals": "22:22",
     "difference": "0",
     "points": "22",
-    "form": "",
+    "form": "W,D,D,L,W",
     "nextOpponent": "Málaga"
   },
   {
@@ -19784,7 +19784,7 @@
     "goals": "25:31",
     "difference": "-6",
     "points": "22",
-    "form": "",
+    "form": "L,L,L,W,L",
     "nextOpponent": "Villarreal"
   },
   {
@@ -19798,7 +19798,7 @@
     "goals": "23:33",
     "difference": "-10",
     "points": "20",
-    "form": "",
+    "form": "W,W,W,L,W",
     "nextOpponent": "Deportivo La Coruña"
   },
   {
@@ -19812,7 +19812,7 @@
     "goals": "19:15",
     "difference": "4",
     "points": "19",
-    "form": "",
+    "form": "W,L,D,W,W",
     "nextOpponent": "Real Madrid"
   },
   {
@@ -19826,7 +19826,7 @@
     "goals": "20:19",
     "difference": "1",
     "points": "19",
-    "form": "",
+    "form": "W,W,D,L,D",
     "nextOpponent": "Espanyol"
   },
   {
@@ -19840,7 +19840,7 @@
     "goals": "21:19",
     "difference": "2",
     "points": "18",
-    "form": "",
+    "form": "W,L,W,L,W",
     "nextOpponent": "Real Sociedad"
   },
   {
@@ -19854,7 +19854,7 @@
     "goals": "14:14",
     "difference": "0",
     "points": "16",
-    "form": "",
+    "form": "D,W,D,W,L",
     "nextOpponent": "Deportivo Alavés"
   },
   {
@@ -19868,7 +19868,7 @@
     "goals": "14:24",
     "difference": "-10",
     "points": "16",
-    "form": "",
+    "form": "D,W,D,L,L",
     "nextOpponent": "Elche"
   },
   {
@@ -19882,7 +19882,7 @@
     "goals": "17:22",
     "difference": "-5",
     "points": "15",
-    "form": "",
+    "form": "L,L,D,W,L",
     "nextOpponent": "Racing Santander"
   },
   {
@@ -19896,7 +19896,7 @@
     "goals": "16:22",
     "difference": "-6",
     "points": "15",
-    "form": "",
+    "form": "W,L,L,W,L",
     "nextOpponent": "Levante"
   },
   {
@@ -19910,7 +19910,7 @@
     "goals": "12:14",
     "difference": "-2",
     "points": "13",
-    "form": "",
+    "form": "L,L,D,L,D",
     "nextOpponent": "FC Barcelona"
   },
   {
@@ -19924,7 +19924,7 @@
     "goals": "10:21",
     "difference": "-11",
     "points": "13",
-    "form": "",
+    "form": "D,W,L,W,L",
     "nextOpponent": "Getafe"
   },
   {
@@ -19938,7 +19938,7 @@
     "goals": "8:21",
     "difference": "-13",
     "points": "13",
-    "form": "",
+    "form": "D,L,L,W,L",
     "nextOpponent": "Valencia"
   },
   {
@@ -19952,7 +19952,7 @@
     "goals": "18:25",
     "difference": "-7",
     "points": "12",
-    "form": "",
+    "form": "L,D,D,L,L",
     "nextOpponent": "Rayo Vallecano"
   },
   {
@@ -19966,7 +19966,7 @@
     "goals": "17:24",
     "difference": "-7",
     "points": "11",
-    "form": "",
+    "form": "L,D,L,L,W",
     "nextOpponent": "Osasuna"
   },
   {
@@ -19980,7 +19980,7 @@
     "goals": "12:28",
     "difference": "-16",
     "points": "5",
-    "form": "",
+    "form": "L,L,L,L,D",
     "nextOpponent": "Sevilla"
   }
 ]
