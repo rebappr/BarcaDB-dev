@@ -248,6 +248,7 @@ grid-template-columns:
 200px
 200px
 1fr
+50px
 110px
 90px;
 
@@ -600,6 +601,11 @@ display:none;
 display:none;
 }
 
+.matches-header div:nth-child(6),
+.matches-line div:nth-child(6){
+display:none;
+}
+
 .matches-header,
 .matches-line{
 grid-template-columns:
@@ -904,6 +910,7 @@ display:none;
                 <div>Competition</div>
 				<div>Matchday</div>
                 <div>Opponent</div>
+                <div>System of play</div>
                 <div>Venue</div>
                 <div>Result</div>
 
@@ -1287,6 +1294,10 @@ return `
 			    }
 			
 			</div>
+
+           <div>
+               ${match["System"]}
+           </div>
 
            <div>
                ${match["Home/Away"]}
