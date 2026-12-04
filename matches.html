@@ -279,12 +279,8 @@ grid-template-columns:
 gap:4px;
 align-items:center;
 font-size:12px;
-}
-
-.matches-line{
 padding:8px;
 border-bottom:1px solid var(--meta-border);
-font-size:12px;
 transition:.2s;
 }
 
@@ -300,6 +296,15 @@ border-bottom:none;
 .matches-header div:last-child,
 .matches-line div:last-child{
 display:flex;
+justify-content:center;
+}
+
+.matches-header div:nth-child(5),
+.matches-line div:nth-child(5),
+.matches-header div:nth-child(6),
+.matches-line div:nth-child(6),
+.matches-header div:nth-child(7),
+.matches-line div:nth-child(7){
 justify-content:center;
 }
 
