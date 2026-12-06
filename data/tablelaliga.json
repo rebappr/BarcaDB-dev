@@ -19741,7 +19741,7 @@
         "score": "2:1"
       }
     ],
-    "nextOpponent": "Celta Vigo"
+    "nextOpponent": "Málaga"
   },
   {
     "season": "2026/27",
@@ -19941,7 +19941,7 @@
         "score": "1:0"
       }
     ],
-    "nextOpponent": "Villarreal"
+    "nextOpponent": "Getafe"
   },
   {
     "season": "2026/27",
@@ -19981,7 +19981,7 @@
         "score": "0:1"
       }
     ],
-    "nextOpponent": "Real Sociedad"
+    "nextOpponent": "Rayo Vallecano"
   },
   {
     "season": "2026/27",
@@ -20061,7 +20061,7 @@
         "score": "0:3"
       }
     ],
-    "nextOpponent": "Deportivo La Coruña"
+    "nextOpponent": "Real Betis"
   },
   {
     "season": "2026/27",
@@ -20106,6 +20106,46 @@
   {
     "season": "2026/27",
     "position": "11",
+    "club": "Osasuna",
+    "matches": "15",
+    "wins": "5",
+    "draws": "4",
+    "losses": "6",
+    "goals": "16:24",
+    "difference": "-8",
+    "points": "19",
+    "form": [
+      {
+        "result": "W",
+        "opponent": "Elche",
+        "score": "2:0"
+      },
+      {
+        "result": "D",
+        "opponent": "Valencia",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Málaga",
+        "score": "1:0"
+      },
+      {
+        "result": "D",
+        "opponent": "Athletic Club",
+        "score": "1:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Deportivo La Coruña",
+        "score": "1:2"
+      }
+    ],
+    "nextOpponent": "Real Madrid"
+  },
+  {
+    "season": "2026/27",
+    "position": "12",
     "club": "Deportivo La Coruña",
     "matches": "15",
     "wins": "4",
@@ -20141,11 +20181,11 @@
         "score": "2:1"
       }
     ],
-    "nextOpponent": "Racing Santander"
+    "nextOpponent": "Athletic Club"
   },
   {
     "season": "2026/27",
-    "position": "12",
+    "position": "13",
     "club": "Rayo Vallecano",
     "matches": "14",
     "wins": "5",
@@ -20181,11 +20221,11 @@
         "score": "3:0"
       }
     ],
-    "nextOpponent": "Levante"
+    "nextOpponent": "Athletic Club"
   },
   {
     "season": "2026/27",
-    "position": "13",
+    "position": "14",
     "club": "Espanyol",
     "matches": "15",
     "wins": "4",
@@ -20225,46 +20265,6 @@
   },
   {
     "season": "2026/27",
-    "position": "14",
-    "club": "Osasuna",
-    "matches": "14",
-    "wins": "4",
-    "draws": "4",
-    "losses": "6",
-    "goals": "14:24",
-    "difference": "-10",
-    "points": "16",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Valencia",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "1:0"
-      },
-      {
-        "result": "D",
-        "opponent": "Athletic Club",
-        "score": "1:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Deportivo La Coruña",
-        "score": "1:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Sevilla",
-        "score": "0:2"
-      }
-    ],
-    "nextOpponent": "Elche"
-  },
-  {
-    "season": "2026/27",
     "position": "15",
     "club": "Celta Vigo",
     "matches": "15",
@@ -20301,7 +20301,7 @@
         "score": "0:3"
       }
     ],
-    "nextOpponent": "FC Barcelona"
+    "nextOpponent": "Espanyol"
   },
   {
     "season": "2026/27",
@@ -20421,20 +20421,25 @@
         "score": "0:2"
       }
     ],
-    "nextOpponent": "Rayo Vallecano"
+    "nextOpponent": "Deportivo Alavés"
   },
   {
     "season": "2026/27",
     "position": "19",
     "club": "Elche",
-    "matches": "14",
+    "matches": "15",
     "wins": "2",
     "draws": "5",
-    "losses": "7",
-    "goals": "17:24",
-    "difference": "-7",
+    "losses": "8",
+    "goals": "17:26",
+    "difference": "-9",
     "points": "11",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Osasuna",
+        "score": "0:2"
+      },
       {
         "result": "L",
         "opponent": "Atlético Madrid",
@@ -20454,14 +20459,9 @@
         "result": "L",
         "opponent": "Valencia",
         "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Rayo Vallecano",
-        "score": "3:0"
       }
     ],
-    "nextOpponent": "Osasuna"
+    "nextOpponent": "Sevilla"
   },
   {
     "season": "2026/27",
