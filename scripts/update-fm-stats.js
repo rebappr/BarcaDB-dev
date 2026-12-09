@@ -3,12 +3,22 @@ import fs from "fs/promises";
 const INPUT_FILE = "data/data.json";
 const OUTPUT_FILE = "data/fm-stats.json";
 
-async function fetchJson(url) {
-	const response = await fetch(url, {
-		headers: {
-			"user-agent": "Mozilla/5.0"
+async function loadMatch(matchId) {
+	const response = await fetch(
+		`https://www.fotmob.com/api/matchDetails?matchId=${matchId}&ccode3=SVK&lang=en`,
+		{
+			headers: {
+				"User-Agent":
+					"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+				"Accept": "application/json",
+				"Accept-Language": "en-US,en;q=0.9",
+				"Referer": "https://www.fotmob.com/",
+				"Origin": "https://www.fotmob.com"
+			}
 		}
-	});
+	);
+
+	console.log(`${matchId}: HTTP ${response.status}`);
 
 	if (!response.ok) {
 		throw new Error(`HTTP ${response.status}`);
@@ -17,16 +27,8 @@ async function fetchJson(url) {
 	return response.json();
 }
 
-function findStat(statsSections, statTitle) {
-	for (const section of statsSections) {
-		for (const stat of section.stats || []) {
-			if (stat.title === statTitle) {
-				return stat;
-			}
-		}
-	}
-
-	return null;
+function getTopStat(topStats, title) {
+	return topStats.find(item => item.title === title);
 }
 
 async function main() {
@@ -34,88 +36,64 @@ async function main() {
 		await fs.readFile(INPUT_FILE, "utf8")
 	);
 
-	let output = {};
+	const output = {};
 
-	try {
-		output = JSON.parse(
-			await fs.readFile(OUTPUT_FILE, "utf8")
-		);
-	} catch {
-		output = {};
-	}
+	const matchesWithFmID = matches.filter(
+		match => match.fmID
+	);
 
-	for (const match of matches) {
-		if (!match.fmID) continue;
+	console.log(
+		`Found ${matchesWithFmID.length} matches with fmID`
+	);
 
+	for (const match of matchesWithFmID) {
 		const matchId = String(match.fmID);
 
-		if (output[matchId]) {
-			continue;
-		}
-
 		try {
-			const data = await fetchJson(
-				`https://www.fotmob.com/api/matchDetails?matchId=${matchId}`
-			);
+			const data = await loadMatch(matchId);
 
-			const stats =
+			const sections =
 				data?.content?.stats?.Periods?.All?.stats || [];
 
 			const topStats =
-				stats.find(
-					s => s.title === "Top stats"
+				sections.find(
+					section => section.title === "Top stats"
 				)?.stats || [];
 
-			const possession = findStat(
-				[{ stats: topStats }],
+			const possession = getTopStat(
+				topStats,
 				"Ball possession"
 			);
 
-			const xg = findStat(
-				[{ stats: topStats }],
+			const xG = getTopStat(
+				topStats,
 				"Expected goals (xG)"
 			);
 
-			const shots = findStat(
-				[{ stats: topStats }],
+			const shots = getTopStat(
+				topStats,
 				"Total shots"
 			);
 
-			const shotsOnTarget = findStat(
-				[{ stats: topStats }],
+			const shotsOnTarget = getTopStat(
+				topStats,
 				"Shots on target"
 			);
 
-			const bigChances = findStat(
-				[{ stats: topStats }],
-				"Big chances"
-			);
-
-			const bigChancesMissed = findStat(
-				[{ stats: topStats }],
-				"Big chances missed"
-			);
-
-			const accuratePasses = findStat(
-				[{ stats: topStats }],
-				"Accurate passes"
-			);
-
-			const yellowCards = findStat(
-				[{ stats: topStats }],
-				"Yellow cards"
-			);
-
-			const corners = findStat(
-				[{ stats: topStats }],
+			const corners = getTopStat(
+				topStats,
 				"Corners"
 			);
 
-			const isHome =
-				match["Home/Away"] === "Home";
+			const yellowCards = getTopStat(
+				topStats,
+				"Yellow cards"
+			);
 
-			const side = isHome ? 0 : 1;
-			const oppSide = isHome ? 1 : 0;
+			const home = match["Home/Away"] === "Home";
+
+			const side = home ? 0 : 1;
+			const oppSide = home ? 1 : 0;
 
 			output[matchId] = {
 				matchId: Number(matchId),
@@ -123,12 +101,12 @@ async function main() {
 				competition: match.Competition,
 				opponent: match["Opp. Team"],
 
-				xG: xg
-					? Number(xg.stats[side])
+				xG: xG
+					? Number(xG.stats[side])
 					: null,
 
-				xGA: xg
-					? Number(xg.stats[oppSide])
+				xGA: xG
+					? Number(xG.stats[oppSide])
 					: null,
 
 				possession: possession
@@ -140,57 +118,19 @@ async function main() {
 					: null,
 
 				shotsOnTarget: shotsOnTarget
-					? Number(
-							shotsOnTarget.stats[side]
-					  )
+					? Number(shotsOnTarget.stats[side])
 					: null,
-
-				bigChances: bigChances
-					? Number(
-							bigChances.stats[side]
-					  )
-					: null,
-
-				bigChancesMissed:
-					bigChancesMissed
-						? Number(
-								bigChancesMissed.stats[
-									side
-								]
-						  )
-						: null,
-
-				accuratePasses:
-					accuratePasses
-						? Number(
-								accuratePasses.rawStats[
-									side
-								].value
-						  )
-						: null,
-
-				yellowCards:
-					yellowCards
-						? Number(
-								yellowCards.stats[
-									side
-								]
-						  )
-						: null,
 
 				corners: corners
-					? Number(
-							corners.stats[side]
-					  )
+					? Number(corners.stats[side])
 					: null,
 
-				lastUpdated:
-					new Date().toISOString()
+				yellowCards: yellowCards
+					? Number(yellowCards.stats[side])
+					: null
 			};
 
-			console.log(
-				`✓ ${matchId} saved`
-			);
+			console.log(`✓ Saved ${matchId}`);
 		} catch (error) {
 			console.error(
 				`✗ ${matchId}: ${error.message}`
@@ -203,7 +143,9 @@ async function main() {
 		JSON.stringify(output, null, 2)
 	);
 
-	console.log("fm-stats.json updated");
+	console.log(
+		`Saved ${Object.keys(output).length} matches`
+	);
 }
 
 main().catch(console.error);
