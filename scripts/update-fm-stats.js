@@ -55,7 +55,7 @@ async function main() {
 
 		try {
 			const data = await fetchJson(
-				`https://www.fm.com/api/matchDetails?matchId=${matchId}`
+				`https://www.fotmob.com/api/matchDetails?matchId=${matchId}`
 			);
 
 			const stats =
