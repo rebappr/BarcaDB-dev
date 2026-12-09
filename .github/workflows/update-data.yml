@@ -40,6 +40,12 @@ jobs:
         with:
           node-version: 22
 
+      - name: Test FotMob JSON
+        run: |
+          curl -L \
+            -H "User-Agent: Mozilla/5.0" \
+            "https://www.fotmob.com/api/matchDetails?matchId=6106262&ccode3=SVK&lang=en"
+
       - name: Generate FM Stats JSON
         run: node scripts/update-fm-stats.js
 
