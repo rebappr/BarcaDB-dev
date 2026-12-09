@@ -123,13 +123,13 @@
     "season": "2026/27",
     "position": "4",
     "club": "Como",
-    "matches": "5",
+    "matches": "6",
     "wins": "4",
-    "draws": "0",
+    "draws": "1",
     "losses": "1",
     "goals": "20:6",
     "difference": "14",
-    "points": "12",
+    "points": "13",
     "form": [
       {
         "result": "W",
@@ -157,11 +157,51 @@
         "score": "4:1"
       }
     ],
-    "nextOpponent": "Real Betis"
+    "nextOpponent": "PSG"
   },
   {
     "season": "2026/27",
     "position": "5",
+    "club": "Real Betis",
+    "matches": "6",
+    "wins": "4",
+    "draws": "1",
+    "losses": "1",
+    "goals": "10:6",
+    "difference": "4",
+    "points": "13",
+    "form": [
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "2:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Borussia Dortmund",
+        "score": "1:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Feyenoord",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Porto",
+        "score": "3:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Lille",
+        "score": "3:2"
+      }
+    ],
+    "nextOpponent": "Arsenal"
+  },
+  {
+    "season": "2026/27",
+    "position": "6",
     "club": "Liverpool",
     "matches": "5",
     "wins": "4",
@@ -198,46 +238,6 @@
       }
     ],
     "nextOpponent": "Porto"
-  },
-  {
-    "season": "2026/27",
-    "position": "6",
-    "club": "Real Betis",
-    "matches": "5",
-    "wins": "4",
-    "draws": "0",
-    "losses": "1",
-    "goals": "10:6",
-    "difference": "4",
-    "points": "12",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Slovan Bratislava",
-        "score": "2:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Borussia Dortmund",
-        "score": "1:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Feyenoord",
-        "score": "1:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Porto",
-        "score": "3:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Lille",
-        "score": "3:2"
-      }
-    ],
-    "nextOpponent": "Como"
   },
   {
     "season": "2026/27",
@@ -722,6 +722,46 @@
   {
     "season": "2026/27",
     "position": "19",
+    "club": "Shakhtar",
+    "matches": "6",
+    "wins": "2",
+    "draws": "1",
+    "losses": "3",
+    "goals": "7:5",
+    "difference": "2",
+    "points": "7",
+    "form": [
+      {
+        "result": "L",
+        "opponent": "Fenerbahce",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Sporting CP",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Inter Milan",
+        "score": "0:1"
+      },
+      {
+        "result": "W",
+        "opponent": "AEK Athens",
+        "score": "3:1"
+      },
+      {
+        "result": "D",
+        "opponent": "PSV Eindhoven",
+        "score": "1:1"
+      }
+    ],
+    "nextOpponent": "Leipzig"
+  },
+  {
+    "season": "2026/27",
+    "position": "20",
     "club": "Stuttgart",
     "matches": "5",
     "wins": "2",
@@ -761,7 +801,7 @@
   },
   {
     "season": "2026/27",
-    "position": "20",
+    "position": "21",
     "club": "Atlético Madrid",
     "matches": "5",
     "wins": "2",
@@ -801,7 +841,7 @@
   },
   {
     "season": "2026/27",
-    "position": "21",
+    "position": "22",
     "club": "Viking",
     "matches": "6",
     "wins": "2",
@@ -841,7 +881,7 @@
   },
   {
     "season": "2026/27",
-    "position": "22",
+    "position": "23",
     "club": "Napoli",
     "matches": "6",
     "wins": "2",
@@ -881,7 +921,7 @@
   },
   {
     "season": "2026/27",
-    "position": "23",
+    "position": "24",
     "club": "Leipzig",
     "matches": "6",
     "wins": "2",
@@ -921,7 +961,7 @@
   },
   {
     "season": "2026/27",
-    "position": "24",
+    "position": "25",
     "club": "Bodø/Glimt",
     "matches": "5",
     "wins": "2",
@@ -961,7 +1001,7 @@
   },
   {
     "season": "2026/27",
-    "position": "25",
+    "position": "26",
     "club": "Roma",
     "matches": "6",
     "wins": "1",
@@ -1001,7 +1041,7 @@
   },
   {
     "season": "2026/27",
-    "position": "26",
+    "position": "27",
     "club": "Linz",
     "matches": "5",
     "wins": "2",
@@ -1041,7 +1081,7 @@
   },
   {
     "season": "2026/27",
-    "position": "27",
+    "position": "28",
     "club": "Porto",
     "matches": "5",
     "wins": "2",
@@ -1078,46 +1118,6 @@
       }
     ],
     "nextOpponent": "Liverpool"
-  },
-  {
-    "season": "2026/27",
-    "position": "28",
-    "club": "Shakhtar",
-    "matches": "5",
-    "wins": "1",
-    "draws": "1",
-    "losses": "3",
-    "goals": "4:5",
-    "difference": "-1",
-    "points": "4",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Fenerbahce",
-        "score": "0:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Sporting CP",
-        "score": "0:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Inter Milan",
-        "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "AEK Athens",
-        "score": "3:1"
-      },
-      {
-        "result": "D",
-        "opponent": "PSV Eindhoven",
-        "score": "1:1"
-      }
-    ],
-    "nextOpponent": "Slovan Bratislava"
   },
   {
     "season": "2026/27",
@@ -1403,12 +1403,12 @@
     "season": "2026/27",
     "position": "36",
     "club": "Slovan Bratislava",
-    "matches": "5",
+    "matches": "6",
     "wins": "0",
     "draws": "0",
-    "losses": "5",
-    "goals": "1:19",
-    "difference": "-18",
+    "losses": "6",
+    "goals": "1:22",
+    "difference": "-21",
     "points": "0",
     "form": [
       {
@@ -1437,6 +1437,6 @@
         "score": "1:6"
       }
     ],
-    "nextOpponent": "Shakhtar"
+    "nextOpponent": "Lille"
   }
 ]
