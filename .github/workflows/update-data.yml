@@ -40,8 +40,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: Update FotMob stats
-        run: node scripts/update-fotmob-stats.js
+      - name: Generate FM Stats JSON
+        run: node scripts/update-fm-stats.js
 
       - name: Commit Changes
         run: |
@@ -53,7 +53,8 @@ jobs:
             data/players.json \
             data/managers.json \
             data/insights.json \
-            data/playersCS.json
+            data/playersCS.json \
+            data/fm-stats.json
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
