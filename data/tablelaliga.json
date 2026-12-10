@@ -19906,6 +19906,46 @@
   {
     "season": "2026/27",
     "position": "6",
+    "club": "Athletic Club",
+    "matches": "15",
+    "wins": "6",
+    "draws": "5",
+    "losses": "4",
+    "goals": "25:16",
+    "difference": "9",
+    "points": "23",
+    "form": [
+      {
+        "result": "W",
+        "opponent": "Rayo Vallecano",
+        "score": "5:0"
+      },
+      {
+        "result": "D",
+        "opponent": "Real Madrid",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Málaga",
+        "score": "4:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Espanyol",
+        "score": "0:1"
+      },
+      {
+        "result": "D",
+        "opponent": "Osasuna",
+        "score": "1:1"
+      }
+    ],
+    "nextOpponent": "Deportivo La Coruña"
+  },
+  {
+    "season": "2026/27",
+    "position": "7",
     "club": "Real Sociedad",
     "matches": "16",
     "wins": "7",
@@ -19945,7 +19985,7 @@
   },
   {
     "season": "2026/27",
-    "position": "7",
+    "position": "8",
     "club": "Villarreal",
     "matches": "15",
     "wins": "6",
@@ -19979,46 +20019,6 @@
         "result": "L",
         "opponent": "Espanyol",
         "score": "0:1"
-      }
-    ],
-    "nextOpponent": "Rayo Vallecano"
-  },
-  {
-    "season": "2026/27",
-    "position": "8",
-    "club": "Athletic Club",
-    "matches": "14",
-    "wins": "5",
-    "draws": "5",
-    "losses": "4",
-    "goals": "20:16",
-    "difference": "4",
-    "points": "20",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Real Madrid",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "4:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Espanyol",
-        "score": "0:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Osasuna",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "2:1"
       }
     ],
     "nextOpponent": "Rayo Vallecano"
@@ -20187,14 +20187,19 @@
     "season": "2026/27",
     "position": "13",
     "club": "Rayo Vallecano",
-    "matches": "14",
+    "matches": "15",
     "wins": "5",
     "draws": "3",
-    "losses": "6",
-    "goals": "18:23",
-    "difference": "-5",
+    "losses": "7",
+    "goals": "18:28",
+    "difference": "-10",
     "points": "18",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Athletic Club",
+        "score": "0:5"
+      },
       {
         "result": "W",
         "opponent": "Levante",
@@ -20214,14 +20219,9 @@
         "result": "L",
         "opponent": "Real Sociedad",
         "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "3:0"
       }
     ],
-    "nextOpponent": "Athletic Club"
+    "nextOpponent": "Villarreal"
   },
   {
     "season": "2026/27",
